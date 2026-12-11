@@ -172,7 +172,7 @@
   "馬爾他": "Malta",
   "土耳其": "Turkey",
   "埃及": "Egypt",
-  "孤松鎮": "Lone Pine", "費爾班克斯": "Fairbanks", "齊納溫泉": "Chena Hot Springs", "安克拉治": "Anchorage", "冰河景": "Glacier View",
+  "孤松鎮": "Lone Pine", "阿拉斯加": "Alaska", "費爾班克斯": "Fairbanks", "齊納溫泉": "Chena Hot Springs", "安克拉治": "Anchorage", "冰河景": "Glacier View",
   "猛獁湖": "Mammoth Lakes",
   "畢夏普": "Bishop"
  },
@@ -937,8 +937,11 @@
   "點心到": "Dim Sum Dao",
   "龍貓共和國": "Totoro Republic",
   "해전곱창（海田烤腸）": "Haejeon Gopchang",
-  "＠cosme TOKYO": "@cosme TOKYO"
- },
+  "＠cosme TOKYO": "@cosme TOKYO",
+    "費爾班克斯國際機場": "Fairbanks International Airport",
+    "泰德史蒂文斯安克雷奇國際機場": "Ted Stevens Anchorage International Airport",
+    "安克拉治歷史藝術博物館": "Anchorage Museum"
+  },
  "placeNotes": {
   "102車站": "Station 102",
   "11.來排隊 燒鵝下莊 肥農叉燒 賴粉": "No. 11 — queue for roast goose, char siu and noodles",
@@ -1078,8 +1081,12 @@
   "鰻魚": "Eel",
   "鰻魚飯": "Unagi rice",
   "麵包": "Bread",
-  "麵包店": "Bakery"
- },
+  "麵包店": "Bakery",
+    "11/27 在這裡看到極光🌌": "Saw the aurora here on 11/27 🌌",
+    "11/30 餵馴鹿（Palmer）": "Fed reindeer on 11/30 (Palmer)",
+    "泡湯＋狗拉雪橇": "Hot springs + dog sledding",
+    "🚁 冰洞直升機報到處": "🚁 Check-in for the ice-cave helicopter tour"
+  },
  "igNames": {
   "🏂⛷️ 滑雪": "🏂⛷️ Skiing"
  }

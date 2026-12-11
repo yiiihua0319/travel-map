@@ -3138,6 +3138,240 @@
      ]
     }
    ]
+  },
+  {
+   "list": "阿拉斯加",
+   "places": [
+    {
+     "name": "Aurora Viewing Area",
+     "url": "https://www.google.com/maps/place/Aurora+Viewing+Area/data=!4m2!3m1!1s0x5132393c84990bdb:0x9fb5f72aa3fddf72",
+     "cat": "sight",
+     "ll": [
+      65.0634,
+      -147.5045
+     ],
+     "note": "11/27 在這裡看到極光🌌"
+    },
+    {
+     "name": "Reindeer Farm",
+     "url": "https://www.google.com/maps/place/Reindeer+Farm/data=!4m2!3m1!1s0x56c8e2c18b582f29:0x39200aaba117504",
+     "cat": "sight",
+     "ll": [
+      61.5411,
+      -149.0591
+     ],
+     "note": "11/30 餵馴鹿（Palmer）"
+    },
+    {
+     "name": "Flattop Mountain",
+     "url": "https://www.google.com/maps/place/Flattop+Mountain/data=!4m2!3m1!1s0x56c89aafc3f2cab3:0x5310c30415e10026",
+     "cat": "sight",
+     "ll": [
+      61.0906,
+      -149.6653
+     ]
+    },
+    {
+     "name": "Moose's Tooth Pub & Pizzeria",
+     "url": "https://www.google.com/maps/place/Moose's+Tooth+Pub+%26+Pizzeria/data=!4m2!3m1!1s0x56c897b9ce6000df:0xd707e127588a8c6c",
+     "cat": "food",
+     "ll": [
+      61.1902,
+      -149.8689
+     ]
+    },
+    {
+     "name": "Pho Lotus",
+     "url": "https://www.google.com/maps/place/Pho+Lotus/data=!4m2!3m1!1s0x56c8974fc3517dc7:0x208aa4ebd729eedd",
+     "cat": "food",
+     "ll": [
+      61.1486,
+      -149.7972
+     ]
+    },
+    {
+     "name": "Snow City Cafe",
+     "url": "https://www.google.com/maps/place/Snow+City+Cafe/data=!4m2!3m1!1s0x56c8bd8153e7c941:0x1bd5d7e0eeebfa45",
+     "cat": "food",
+     "ll": [
+      61.2185,
+      -149.9029
+     ]
+    },
+    {
+     "name": "Glen Alps / Flattop Trailhead",
+     "url": "https://www.google.com/maps/place/Glen+Alps+%2F+Flattop+Trailhead/data=!4m2!3m1!1s0x56c89a9f0e760871:0x41551d96dba29326",
+     "cat": "sight",
+     "ll": [
+      61.1028,
+      -149.683
+     ]
+    },
+    {
+     "name": "University of Alaska Museum of the North",
+     "url": "https://www.google.com/maps/place/University+of+Alaska+Museum+of+the+North/data=!4m2!3m1!1s0x51325b4b7cbbc601:0xa5b80d8047b26e59",
+     "cat": "sight",
+     "ll": [
+      64.859,
+      -147.8422
+     ]
+    },
+    {
+     "name": "Brewsters Restaurant",
+     "url": "https://www.google.com/maps/place/Brewsters+Restaurant/data=!4m2!3m1!1s0x51325b26f92de4ad:0x9592a27a84c9a0e1",
+     "cat": "food",
+     "ll": [
+      64.8369,
+      -147.8103
+     ]
+    },
+    {
+     "name": "Walmart Supercenter",
+     "url": "https://www.google.com/maps/place/Walmart+Supercenter/data=!4m2!3m1!1s0x513245695ba62007:0x9645e3f21fef84bd",
+     "cat": "shop",
+     "ll": [
+      64.8569,
+      -147.6896
+     ]
+    },
+    {
+     "name": "Santa Claus House",
+     "url": "https://www.google.com/maps/place/Santa+Claus+House/data=!4m2!3m1!1s0x51324d4f91f3e801:0x2840219de72fedd1",
+     "cat": "shop",
+     "ll": [
+      64.755,
+      -147.3431
+     ]
+    },
+    {
+     "name": "The Pump House Restaurant Fairbanks",
+     "url": "https://www.google.com/maps/place/The+Pump+House+Restaurant+Fairbanks/data=!4m2!3m1!1s0x51325b720652fe6d:0xb549c85f1b4a257b",
+     "cat": "food",
+     "ll": [
+      64.8318,
+      -147.8858
+     ]
+    },
+    {
+     "name": "Chena Hot Springs Resort",
+     "url": "https://www.google.com/maps/place/Chena+Hot+Springs+Resort/data=!4m2!3m1!1s0x5133d8acb8f60ccb:0x3b69840ff86f3f06",
+     "cat": "stay",
+     "ll": [
+      65.0518,
+      -146.0474
+     ],
+     "note": "泡湯＋狗拉雪橇"
+    },
+    {
+     "name": "Aurora Ice Museum",
+     "url": "https://www.google.com/maps/place/Aurora+Ice+Museum/data=!4m2!3m1!1s0x5133ca2b0068b577:0xf6d6d6a2e82c85b0",
+     "cat": "sight",
+     "ll": [
+      64.8835,
+      -146.8551
+     ]
+    },
+    {
+     "name": "Running Reindeer Ranch",
+     "url": "https://www.google.com/maps/place/Running+Reindeer+Ranch/data=!4m2!3m1!1s0x513242e0aabda225:0xb1bc629fac568ccd",
+     "cat": "sight",
+     "ll": [
+      64.9124,
+      -147.9419
+     ]
+    },
+    {
+     "name": "費爾班克斯國際機場",
+     "url": "https://www.google.com/maps/place/%E8%B2%BB%E7%88%BE%E7%8F%AD%E5%85%8B%E6%96%AF%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4/data=!4m2!3m1!1s0x51325b0f2d7a32cd:0xe7b5cc3c614d9c02",
+     "cat": "other",
+     "ll": [
+      64.8205,
+      -147.8652
+     ]
+    },
+    {
+     "name": "泰德史蒂文斯安克雷奇國際機場",
+     "url": "https://www.google.com/maps/place/%E6%B3%B0%E5%BE%B7%E5%8F%B2%E8%92%82%E6%96%87%E6%96%AF%E5%AE%89%E5%85%8B%E9%9B%B7%E5%A5%87%E5%9C%8B%E9%9A%9B%E6%A9%9F%E5%A0%B4/data=!4m2!3m1!1s0x56c8a2b56b971a11:0x96b75a34a7bd6faf",
+     "cat": "other",
+     "ll": [
+      61.1808,
+      -149.9926
+     ]
+    },
+    {
+     "name": "安克拉治歷史藝術博物館",
+     "url": "https://www.google.com/maps/place/%E5%AE%89%E5%85%8B%E6%8B%89%E6%B2%BB%E6%AD%B7%E5%8F%B2%E8%97%9D%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8/data=!4m2!3m1!1s0x56c896296ce7438d:0x5745ca1a5052f9af",
+     "cat": "sight",
+     "ll": [
+      61.2161,
+      -149.8853
+     ]
+    },
+    {
+     "name": "Sheep Mountain Lodge",
+     "url": "https://www.google.com/maps/place/Sheep+Mountain+Lodge/data=!4m2!3m1!1s0x56c97539e801d9eb:0x911277bd28fe69ad",
+     "cat": "sight",
+     "ll": [
+      61.8004,
+      -148.255
+     ],
+     "note": "🚁 冰洞直升機報到處"
+    },
+    {
+     "name": "Beluga Point",
+     "url": "https://www.google.com/maps/place/Beluga+Point/data=!4m2!3m1!1s0x56c8847ecea3bec1:0x6c498aac81852499",
+     "cat": "sight",
+     "ll": [
+      60.9997,
+      -149.6501
+     ]
+    },
+    {
+     "name": "Alaska Wildlife Conservation Center",
+     "url": "https://www.google.com/maps/place/Alaska+Wildlife+Conservation+Center/data=!4m2!3m1!1s0x56c876b20a7fd467:0xd959a1a66e3b4773",
+     "cat": "sight",
+     "ll": [
+      60.822,
+      -148.9824
+     ]
+    },
+    {
+     "name": "Portage Lake",
+     "url": "https://www.google.com/maps/place/Portage+Lake/data=!4m2!3m1!1s0x56c80b4df5d93897:0xf88deacad6f86c52",
+     "cat": "sight",
+     "ll": [
+      60.7689,
+      -148.8072
+     ]
+    },
+    {
+     "name": "Jack Sprat",
+     "url": "https://www.google.com/maps/place/Jack+Sprat/data=!4m2!3m1!1s0x56c87b32f03a1591:0x13be488b83e4267c",
+     "cat": "food",
+     "ll": [
+      60.9608,
+      -149.1107
+     ]
+    },
+    {
+     "name": "Jimmy's Asian Food Restaurant",
+     "url": "https://www.google.com/maps/place/Jimmy's+Asian+Food+Restaurant/data=!4m2!3m1!1s0x56c89793954667e3:0xcee64634740d6324",
+     "cat": "food",
+     "ll": [
+      61.175,
+      -149.8877
+     ]
+    },
+    {
+     "name": "Inferno Seafood Boil",
+     "url": "https://www.google.com/maps/place/Inferno+Seafood+Boil/data=!4m2!3m1!1s0x56c89900bd0d9055:0x1c6e23d2ddd0face",
+     "cat": "food",
+     "ll": [
+      61.1125,
+      -149.92
+     ]
+    }
+   ]
   }
  ],
  "CN": [
