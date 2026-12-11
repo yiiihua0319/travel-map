@@ -176,8 +176,8 @@ document.getElementById('content').textContent = T('loading');
 
   if (pins.length) {
     const cmap = L.map('country-map', { scrollWheelZoom: false });
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_nolabels/{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 14
+    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+      attribution: 'Tiles &copy; Esri', maxZoom: 14
     }).addTo(cmap);
     const group = [], seen = new Set();
     let pj = 0;
